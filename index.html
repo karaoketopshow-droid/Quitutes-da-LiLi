@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#741b3b">
+<meta name="description" content="Cardápio digital Quitutes da LiLi">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Quitutes da LiLi</title>
+<style>
+:root{--wine:#741b3b;--pink:#ef6b9b;--cream:#fff8f2;--ink:#33242a}
+*{box-sizing:border-box}body{margin:0;background:#fff8f2;color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:linear-gradient(135deg,#741b3b,#a52b55);color:white;padding:24px 18px 22px;text-align:center;border-radius:0 0 26px 26px}
+.brand{display:flex;align-items:center;justify-content:center;gap:14px;max-width:700px;margin:auto}
+.mascote{width:108px;height:145px;object-fit:contain;object-position:center bottom}
+.mascote-emoji{font-size:70px}
+h1{font-family:Georgia,serif;font-size:clamp(30px,7vw,42px);margin:0 0 5px}
+header p{margin:0;color:#ffe6ee;font-weight:600;letter-spacing:.08em;font-size:12px}
+main{max-width:760px;margin:22px auto;padding:0 14px 100px}
+.intro{text-align:center;margin:10px 0 20px;color:#76545f}
+.menu{display:grid;gap:10px}
+.item{background:white;border:1px solid #f1dce3;border-radius:15px;padding:14px 15px;display:flex;justify-content:space-between;align-items:center;gap:14px;box-shadow:0 3px 12px #5b20300c}
+.item h2{font-size:16px;margin:0 0 4px;color:#512033}
+.item p{margin:0;font-size:13px;color:#856d76}
+.price{font-weight:800;color:#8d2148;white-space:nowrap;font-size:16px}
+.section{font-size:18px;color:#741b3b;margin:22px 2px 10px;font-family:Georgia,serif}
+.note{font-size:12px;color:#8b737b;text-align:center;margin:18px 0}
+.order{position:fixed;bottom:14px;left:14px;right:14px;max-width:730px;margin:auto;background:#20b85a;color:white;text-decoration:none;text-align:center;padding:16px;border-radius:999px;font-weight:800;box-shadow:0 6px 22px #0002}
+footer{text-align:center;color:#9a7e88;font-size:12px;padding:0 0 90px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img class="mascote" src="assets/mascote.png" alt="Mascote da Quitutes da LiLi">
+    <div><h1>Quitutes da LiLi</h1><p>CARDÁPIO • FEITO COM AMOR</p></div>
+  </div>
+</header>
+<main>
+  <p class="intro">Lista completa em texto para todos consultarem os nomes, tamanhos e preços.</p>
+  <h2 class="section">Lista do cardápio</h2>
+  <h2 class="section">Empadões e empadinhas</h2>
+  <div class="menu">
+    <article class="item"><div><h2>Empadinha</h2><p>O cento</p></div><div class="price">R$ 110,00</div></article>
+    <article class="item"><div><h2>Empadão</h2><p>Pequeno (P)</p></div><div class="price">R$ 80,00</div></article>
+    <article class="item"><div><h2>Empadão</h2><p>Médio (M)</p></div><div class="price">R$ 120,00</div></article>
+  </div>
+  <h2 class="section">Doces e sobremesas</h2>
+  <div class="menu">
+    <article class="item"><div><h2>Rabanada</h2><p>Unidade</p></div><div class="price">R$ 4,00</div></article>
+    <article class="item"><div><h2>Rabanada recheada</h2><p>Unidade</p></div><div class="price">R$ 8,00</div></article>
+    <article class="item"><div><h2>Pudim</h2><p>Pequeno (P)</p></div><div class="price">R$ 35,00</div></article>
+    <article class="item"><div><h2>Pudim</h2><p>Grande</p></div><div class="price">R$ 70,00</div></article>
+    <article class="item"><div><h2>Manjar</h2><p>Pequeno</p></div><div class="price">R$ 45,00</div></article>
+    <article class="item"><div><h2>Pavê</h2></div><div class="price">R$ 60,00</div></article>
+    <article class="item"><div><h2>Bolo picininha</h2><p>Pequeno (P)</p></div><div class="price">R$ 25,00</div></article>
+    <article class="item"><div><h2>Bolo picininha</h2><p>Médio (M)</p></div><div class="price">R$ 40,00</div></article>
+    <article class="item"><div><h2>Banofre</h2><p>Pequeno (P)</p></div><div class="price">R$ 60,00</div></article>
+  </div>
+  <h2 class="section">Salgados</h2>
+  <div class="menu">
+    <article class="item"><div><h2>Porção de bolinhos de bacalhau</h2><p>25 unidades</p></div><div class="price">R$ 50,00</div></article>
+    <article class="item"><div><h2>Salgados fritos</h2></div><div class="price">R$ 60,00</div></article>
+    <article class="item"><div><h2>Salgados congelados</h2></div><div class="price">R$ 55,00</div></article>
+    <article class="item"><div><h2>Salgados assados</h2><p>O cento</p></div><div class="price">R$ 110,00</div></article>
+    <article class="item"><div><h2>Salgados assados</h2><p>Bandejinha com 12 unidades</p></div><div class="price">R$ 15,00</div></article>
+  </div>
+  <p class="note">Preços conforme cardápio informado pelo estabelecimento.</p>
+</main>
+<a class="order" href="https://wa.me/5521984510527?text=Ol%C3%A1%2C%20vim%20pelo%20card%C3%A1pio%20da%20Quitutes%20da%20LiLi!" target="_blank" rel="noopener">PEDIR PELO WHATSAPP • (21) 98451-0527</a>
+<footer>Quitutes da LiLi</footer>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+}
+</script>
+</body></html>

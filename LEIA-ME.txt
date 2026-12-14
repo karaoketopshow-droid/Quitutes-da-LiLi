@@ -1,0 +1,12 @@
+QUITUTES DA LILI — CARDÁPIO DIGITAL
+
+Este pacote contém o site/PWA pronto para publicar e depois empacotar como APK.
+
+1. Extraia o ZIP.
+2. Envie os arquivos e a pasta assets (se existir) para um serviço de hospedagem estática, como Netlify.
+3. Abra o endereço publicado no PWABuilder para gerar o pacote Android.
+
+O botão de pedido abre o WhatsApp (21) 98451-0527.
+O cardápio usa somente nomes, tamanhos e preços informados; não inclui fotos dos produtos.
+
+Observação: este pacote é o projeto web instalável, não um APK Android já compilado.
